@@ -43,7 +43,7 @@ import {
 } from "./validation.js";
 
 export const DEFAULT_BASE_URL = "https://api.solvemoor.com";
-export const SDK_VERSION = "0.1.1";
+export const SDK_VERSION = "0.1.2";
 
 const DEFAULT_TIMEOUT_MS = 30_000;
 const DEFAULT_POLL_INTERVAL_MS = 1_500;

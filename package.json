@@ -1,6 +1,6 @@
 {
   "name": "@solvemoor/sdk",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Official zero-dependency TypeScript and Node.js SDK for the Solvemoor PopularCaptcha solving API ($0 on failed tasks) with drop-in CapSolver, 2Captcha, NopeCHA, and Anti-Captcha adapters.",
   "author": "Solvemoor <dev@solvemoor.com>",
   "license": "MIT",
@@ -72,7 +72,7 @@
   "homepage": "https://solvemoor.com/docs",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/solvemoor/solvemoor-js.git"
+    "url": "git+https://github.com/Solvemoor/solvemoor-js.git"
   },
   "bugs": {
     "url": "https://github.com/solvemoor/solvemoor-js/issues"

@@ -93,6 +93,6 @@ describe("Dual ESM + CJS Build & Type Declarations", () => {
     const pkg = JSON.parse(fs.readFileSync(path.join(SDK_ROOT, "package.json"), "utf8")) as {
       version: string;
     };
-    assert.equal(pkg.version, "0.1.1");
+    assert.equal(pkg.version, "0.1.2");
   });
 });
