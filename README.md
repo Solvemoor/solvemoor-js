@@ -3,6 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/%40solvemoor%2Fsdk.svg)](https://www.npmjs.com/package/@solvemoor/sdk)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 18](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](https://nodejs.org/)
+[![Claim $0.10 Test Credit](https://solvemoor.com/api/public/badge/GH_JS_TRIAL.svg)](https://solvemoor.com/go/GH_JS_TRIAL)
 
 Official TypeScript / Node.js SDK for the [Solvemoor](https://solvemoor.com) Client API (`https://api.solvemoor.com`).
 
