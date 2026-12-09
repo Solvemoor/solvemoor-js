@@ -1,0 +1,95 @@
+{
+  "name": "@solvemoor/sdk",
+  "version": "0.1.1",
+  "description": "Official zero-dependency TypeScript and Node.js SDK for the Solvemoor PopularCaptcha solving API ($0 on failed tasks) with drop-in CapSolver, 2Captcha, NopeCHA, and Anti-Captcha adapters.",
+  "author": "Solvemoor <dev@solvemoor.com>",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./compat": {
+      "import": {
+        "types": "./dist/esm/compat.d.ts",
+        "default": "./dist/esm/compat.js"
+      },
+      "require": {
+        "types": "./dist/cjs/compat.d.ts",
+        "default": "./dist/cjs/compat.js"
+      }
+    },
+    "./adapters": {
+      "import": {
+        "types": "./dist/esm/adapters/index.d.ts",
+        "default": "./dist/esm/adapters/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/adapters/index.d.ts",
+        "default": "./dist/cjs/adapters/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "solvemoor",
+    "captcha",
+    "captcha-solver",
+    "captcha-api",
+    "popularcaptcha",
+    "sdk",
+    "typescript",
+    "nodejs",
+    "playwright",
+    "puppeteer",
+    "web-scraping",
+    "automation",
+    "capsolver",
+    "2captcha",
+    "nopecha",
+    "anti-captcha",
+    "esm",
+    "zero-dependencies"
+  ],
+  "homepage": "https://solvemoor.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/solvemoor/solvemoor-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/solvemoor/solvemoor-js/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "node scripts/build.mjs --check",
+    "test": "node scripts/test.mjs",
+    "clean": "node -e \"const fs=require('node:fs');fs.rmSync('dist',{recursive:true,force:true});fs.rmSync('dist-test',{recursive:true,force:true});\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
